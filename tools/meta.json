@@ -1,0 +1,14 @@
+{
+ "id": "food-gb",
+ "country": "GB",
+ "langs": [
+  "en"
+ ],
+ "name": "McCance and Widdowson's",
+ "source": "McCance and Widdowson's The Composition of Foods Integrated Dataset (CoFID) 2021, Public Health England / Office for Health Improvement and Disparities",
+ "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+ "license": "Open Government Licence v3.0",
+ "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "credit": "Contains public sector information licensed under the Open Government Licence v3.0: McCance and Widdowson's Composition of Foods Integrated Dataset (CoFID) 2021.",
+ "checked": "2026-12-09"
+}

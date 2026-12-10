@@ -25,7 +25,7 @@ FOODS = {
     "milk": "12-313", "cheese": "12-346", "yoghurt": "12-184", "butter": "17-685", "oil": "17-038",
     "sweets": "17-101", "cake": "11-956", "fizzy_drink": "17-175", "salmon": "16-359", "beef": "18-470",
     "nuts": "14-896", "peas": "13-536", "spinach": "13-572", "kiwi": "14-371", "blueberries": "14-325",
-    "avocado": "14-386", "chocolate": "17-491", "orange_juice": "14-329", "honey": "17-050",
+    "avocado": "14-386", "chocolate": "17-491", "milk_chocolate": "17-648", "orange_juice": "14-329", "honey": "17-050",
     "liver_paste": "19-317", "peanut_butter": "14-892",
 }
 #: sheet -> {CoFID column code: (the teacher's nutrient, CoFID unit)}

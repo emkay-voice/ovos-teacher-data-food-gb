@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-teacher-data-food-gb"
-version = "0.1.0a2"
+version = "0.1.0a3"
 description = "What is in the food – nutrients per 100 g from McCance and Widdowson's (United Kingdom) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core)."
 readme = "README.md"
 license = {text = "Apache-2.0 (code); data: Open Government Licence v3.0"}
@@ -28,6 +28,7 @@ build = ["openpyxl"]
 Homepage = "https://github.com/emkay-voice/ovos-teacher-data-food-gb"
 Source = "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid"
 Teacher = "https://github.com/emkay-voice/ovos-skill-cooking-teacher"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-teacher-data-food-gb/main/icon.png"
 
 [project.entry-points."ovos.teacher.data"]
 food-gb = "ovos_teacher_data_food_gb:DATA"
